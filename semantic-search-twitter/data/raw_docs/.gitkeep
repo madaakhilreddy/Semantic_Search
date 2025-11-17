@@ -1,0 +1,8 @@
+# Placeholder for raw documentation files
+# Download Twitter API docs and place them here as markdown files
+
+Example:
+- tweet-lookup.md
+- user-lookup.md
+- streaming.md
+- search-tweets.md
